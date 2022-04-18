@@ -1,0 +1,24 @@
+# What is Putty
+
+Putty is a free implementation of SSH (and telnet) for PCs running Microsoft Windows, that runs on Linux released in 1997. The version on university computers has been updated to 2016, with release 0.67 which is not the latest release but gets the Job done. 
+
+## How to use?
+
+You will have been supplied with a Host Name or IP address, we were supplied with a Prod, and a Sand. Sand was not set up properly so we didn't use it. Left the port as 22, and connection type as SSH. You can alter some other things here in the category, and how the configuration closes. After opening it up it brings you to a Linux CLI Terminal where it prompts you to login. 
+
+## Basic Commands
+
+If you are unfamiliar with Linux and unix commands here are some you will use frequently and what they do
+
+* pwd - States absolute path of where you are from root.
+![pwd](https://user-images.githubusercontent.com/48269761/163740407-315e22ea-8037-46f0-9bb7-cbcd157162f1.png)
+* ls - Lists current files & directories in the current directory.
+![ls](https://user-images.githubusercontent.com/48269761/163740548-49a5929f-657d-4ae9-a4f6-43c922ddd26c.png)
+* cd - Used to Navigate to another directory. 
+* mkdir - to make directories, Spaces between words will make separate directories. so in current example
+![mkdir](https://user-images.githubusercontent.com/48269761/163740609-203852db-a4e0-400c-a38c-7c35b76a598e.png)
+* rmdir - to remove directories 
+* man - gives you a list of commands for the command you are looking into 
+* --help - similar to Man except more specific
+* sudo - 
+* apt - 
