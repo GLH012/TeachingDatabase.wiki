@@ -39,3 +39,13 @@ If you are unfamiliar with Linux and unix commands here are some you will use fr
 * sudo - 
 
 * apt - 
+
+## Running Python off Putty
+
+So the main thing with this project is to make the SSH connect to a browser, and to the MySQL database,
+We were provided with some code to make that happen and here's what we did.
+
+Sudo python3 teachingDbMain.py - and that produced this
+
+![sudo py3 tdbmainpy](https://user-images.githubusercontent.com/48269761/163743019-e3c9ec3b-bbe5-4492-84ae-13439e185622.png)
+
