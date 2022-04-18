@@ -4,7 +4,13 @@ Putty is a free implementation of SSH (and telnet) for PCs running Microsoft Win
 
 ## How to use?
 
-You will have been supplied with a Host Name or IP address, we were supplied with a Prod, and a Sand. Sand was not set up properly so we didn't use it. Left the port as 22, and connection type as SSH. You can alter some other things here in the category, and how the configuration closes. After opening it up it brings you to a Linux CLI Terminal where it prompts you to login. 
+You will have been supplied with a Host Name or IP address, we were supplied with a Prod, and a Sand. Sand was not set up properly so we didn't use it. Left the port as 22, and connection type as SSH. You can alter some other things here in the category, and how the configuration closes. 
+
+![PuTTY Config](https://user-images.githubusercontent.com/48269761/163743248-6b30f8aa-c813-4b1d-b504-6121aab730fa.png)
+
+After opening it up it brings you to a Linux CLI Terminal where it prompts you to login. 
+
+![CLI Terminal censored](https://user-images.githubusercontent.com/48269761/163743416-28a7f92f-fe8d-478b-ab20-bd5a87f2d4f3.png)
 
 ## Basic Commands
 
