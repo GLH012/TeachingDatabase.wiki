@@ -11,14 +11,25 @@ You will have been supplied with a Host Name or IP address, we were supplied wit
 If you are unfamiliar with Linux and unix commands here are some you will use frequently and what they do
 
 * pwd - States absolute path of where you are from root.
+
 ![pwd](https://user-images.githubusercontent.com/48269761/163740407-315e22ea-8037-46f0-9bb7-cbcd157162f1.png)
+
 * ls - Lists current files & directories in the current directory.
+
 ![ls](https://user-images.githubusercontent.com/48269761/163740548-49a5929f-657d-4ae9-a4f6-43c922ddd26c.png)
+
 * cd - Used to Navigate to another directory. 
+
 * mkdir - to make directories, Spaces between words will make separate directories. so in current example
+
 ![mkdir](https://user-images.githubusercontent.com/48269761/163740609-203852db-a4e0-400c-a38c-7c35b76a598e.png)
+
 * rmdir - to remove directories 
+
 * man - gives you a list of commands for the command you are looking into 
+
 * --help - similar to Man except more specific
+
 * sudo - 
+
 * apt - 
