@@ -18,7 +18,13 @@ If you are unfamiliar with Linux and unix commands here are some you will use fr
 
 ![ls](https://user-images.githubusercontent.com/48269761/163740548-49a5929f-657d-4ae9-a4f6-43c922ddd26c.png)
 
-* cd - Used to Navigate to another directory. 
+* cd - Used to Navigate to another directory. Cd [directory name] will bring you into the directory you want to go to. cd .. will bring you out of the one you up one dir, and cd on it's own will return you to the home directory of the current environment. 
+
+![cd project](https://user-images.githubusercontent.com/48269761/163741223-05abca34-6834-498c-bf1d-c5204ea01121.png)
+
+![cd dot dot](https://user-images.githubusercontent.com/48269761/163741237-639ae117-1314-421c-beea-8fcb7a8afee3.png)
+
+![cd](https://user-images.githubusercontent.com/48269761/163741250-d2ba284b-1913-4392-b41a-66774e52267d.png)
 
 * mkdir - to make directories, Spaces between words will make separate directories. so in current example
 
