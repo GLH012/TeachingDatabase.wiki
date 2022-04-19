@@ -25,3 +25,6 @@ Sudo python3 teachingDbMain.py - and that produced this
 
 ![sudo py3 tdbmainpy](https://user-images.githubusercontent.com/48269761/163743019-e3c9ec3b-bbe5-4492-84ae-13439e185622.png)
 
+Leaving this open in the terminal, opening Chrome put the ip into the address bar, it would eventually load the following.
+
+![Website](https://user-images.githubusercontent.com/48269761/163896314-590f8f09-e290-48c9-93d1-831d19c33980.png)
