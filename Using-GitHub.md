@@ -3,7 +3,7 @@ This page is simply to help guide those who have little to no experience with Gi
 
 ## Downloading
 
-Github has a handy side application called GitHub Desktop. This is the main way to interact with the Repository directly. You can use an coding API's direct Git system, if you set it up correctly. In our project so far some users use PyCharm which has an inbuilt system to upload code to GitHub.
+Github has a handy side application called **[GitHub Desktop](https://desktop.github.com)**. This is the main way to interact with the Repository directly. You can use an coding API's direct Git system, if you set it up correctly. In our project so far some users use PyCharm which has an inbuilt system to upload code to GitHub.
 
 ## Creating a Repository 
 
