@@ -21,10 +21,17 @@ If you are unfamiliar with Linux and unix commands this [Link](https://maker.pro
 So the main thing with this project is to make the SSH connect to a browser, and to the MySQL database,
 We were provided with some code to make that happen and here's what we did.
 
-Sudo python3 teachingDbMain.py - and that produced this
+Sudo python3 teachingDbMain.py - and that produced the following. Which is like a program within PuTTY, you could Run bottle specific Commands in this section and it would show user connections.
 
 ![sudo py3 tdbmainpy](https://user-images.githubusercontent.com/48269761/163743019-e3c9ec3b-bbe5-4492-84ae-13439e185622.png)
 
 Leaving this open in the terminal, opening Chrome put the ip into the address bar, it would eventually load the following.
 
 ![Website](https://user-images.githubusercontent.com/48269761/163896314-590f8f09-e290-48c9-93d1-831d19c33980.png)
+
+User connections to the server (in Terminal)
+
+![connections to the server](https://user-images.githubusercontent.com/48269761/163896609-d5fe90d3-b1a2-4ba6-9110-9785c98d52cb.png)
+
+
+
