@@ -17,8 +17,20 @@ To clone a repository start by opening up the GitHub desktop application and ope
 
 With the window that pops up select the **URL** tab and insert the GitHub repository URL or Username/Repository that you want to copy into the text box labled **Repository URL or GitHub username and repository** and follow through with clicking **Clone**.
 
-![](https://i.imgur.com/s9MS1BQ.png) ![](https://i.imgur.com/vAbRO58.png)
+![](https://i.imgur.com/JXToNyl.png) ![](https://i.imgur.com/vAbRO58.png)
+
+## Creating a fork of an existing repository
+
+Creating a fork of an existing repository allows you to create a clone of the current version of the repository that you have full access to edit, delete and add files to.
+
+On the [GitHub repository](https://github.com/GLH012) page you will be able to create a fork repository by clicking on ![](https://i.imgur.com/6CV0EqG.png) on the top right of the screen to open up the fork creation screen if you are logged into your GitHub account
+
+![](https://i.imgur.com/RsL5pwL.png)
+
+Select your GitHub account if logged into multiple, decide on a repository name and then create the fork of the GitHub repository
+
+![](https://i.imgur.com/n5zTgAK.png)
 
 ## Commits, Pulling, and Pushing
 
-Commits are essentially, save points. When you've completed a section of code it's a good recommendation to save the code and make a commit (title & Description), You can make as many commits as you want, and when you are done for the day, You can Push all your Commits to the main repository or your branch, and people can download it from their end. 
+Commits are essentially, save points. When you've completed a section of code it's a good recommendation to save the code and make a commit (title & Description), You can make as many commits as you want, and when you are done for the day, You can Push all your Commits to the main repository or your branch, and people can download it from their end.
