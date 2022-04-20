@@ -19,7 +19,7 @@ With the window that pops up select the **URL** tab and insert the GitHub reposi
 
 ![](https://i.imgur.com/JXToNyl.png) ![](https://i.imgur.com/vAbRO58.png)
 
-## Creating a fork of an existing repository
+## Fork an existing repository
 
 Creating a fork of an existing repository allows you to create a clone of the current version of the repository that you have full access to edit, delete and add files to.
 
