@@ -11,7 +11,13 @@ This step seems fairly simple, using the GitHub website you can create a git by 
 
 ## Cloning repository
 
-Now that you've set up a repository, you can (Will fix later)
+To clone a repository start by opening up the GitHub desktop application and opening the drop-down menu for **File** and click **Clone Repository**, alternatively press **Ctrl + Shift + O**
+
+![](https://i.imgur.com/yPDNNSR.png)
+
+With the window that pops up select the **URL** tab and insert the GitHub repository URL or Username/Repository that you want to copy into the text box labled **Repository URL or GitHub username and repository** and follow through with clicking **Clone**.
+
+![](https://i.imgur.com/s9MS1BQ.png) ![](https://i.imgur.com/vAbRO58.png)
 
 ## Commits, Pulling, and Pushing
 
