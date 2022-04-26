@@ -12,9 +12,24 @@ After opening it up it brings you to a Linux CLI Terminal where it prompts you t
 
 ![CLI Terminal censored](https://user-images.githubusercontent.com/48269761/163743416-28a7f92f-fe8d-478b-ab20-bd5a87f2d4f3.png)
 
-## Basic Commands
+# Basic Commands
 
 If you are unfamiliar with Linux and unix commands this [Link](https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners). Has a ton of useful information on each Command and what they do.
+
+# Pulling Git to Putty
+
+Since we are using Github to keep the code in one space, we are able to pull code from git like with did with our own computers. 
+Using the line below we can throw this into our projects Directory. Followed by example.
+
+> git clone https://github.com/GLH012/TeachingDatabase.git 
+
+![Cloning Git](https://user-images.githubusercontent.com/48269761/165233521-e05deb76-453b-42e6-acd2-2a16741ddb1d.png)
+
+Then pulling from the Git is simply the line below, followed by Example.
+
+> git pull https://github.com/GLH012/TeachingDatabase
+
+![pulling from git](https://user-images.githubusercontent.com/48269761/165233644-e9378a2f-f39d-4974-bacd-bbf2d95019ad.png)
 
 ## Running Python off Putty
 
