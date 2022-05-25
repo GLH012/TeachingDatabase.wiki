@@ -8,7 +8,7 @@ You will have been supplied with a Host Name or IP address, we were supplied wit
 
 ![PuTTY Config](https://user-images.githubusercontent.com/48269761/163743248-6b30f8aa-c813-4b1d-b504-6121aab730fa.png)
 
-After opening it up it brings you to a Linux CLI Terminal where it prompts you to login. 
+After opening it up it brings you to a Linux CLI Terminal where it prompts you to login. The username and password should be your login details to USC if given the authority to access the database.
 
 ![CLI Terminal censored](https://user-images.githubusercontent.com/48269761/163743416-28a7f92f-fe8d-478b-ab20-bd5a87f2d4f3.png)
 
