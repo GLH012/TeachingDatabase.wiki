@@ -1,7 +1,11 @@
 Making a local copy of the database to test out allows for faster and easier changes to be done to the server for testing before implementing to the live server which is hosted on another network. This is mainly cloning a copy of the database to be able to be used locally for testing which could potentially cause the live server to stop working by accident.
-Before setting up local database server:
+
+## Before setting up local database server
+
 Download and install [Visual Studio](https://visualstudio.microsoft.com/downloads/%20), make sure to also install Python development tools during this installation.  https://visualstudio.microsoft.com/downloads/  
 Download and install MySQL Workbench 8.0
+
+## Setting up local database server
 
 With MySQL Workbench open, create a new connection as shown below and access it.
 
