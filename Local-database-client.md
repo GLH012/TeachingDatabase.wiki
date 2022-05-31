@@ -4,7 +4,7 @@ Making a local copy of the database to test out allows for faster and easier cha
 
 Download and install [Visual Studio](https://visualstudio.microsoft.com/downloads/%20), make sure to also install Python development tools during this.
 
-Download and install MySQL Workbench 8.0](https://dev.mysql.com/downloads/workbench/)
+Download and install [MySQL Workbench 8.0](https://dev.mysql.com/downloads/workbench/)
 
 ## Setting up local database server
 
