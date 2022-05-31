@@ -8,7 +8,8 @@ Upon loading the website use your USC login credentials to access USC Anywhere
 ![](https://i.imgur.com/aIXsqpW.png)
 
 ## For Citrix Workspace
-Download and install the Citrix Workspace application at https://www.citrix.com/en-au/products/receiver.html
+Download and install **[Citrix Workspace](https://www.citrix.com/en-au/products/receiver.html)**
+
 After opening up Citrix Workspace you will be asked for either a URL or email address, copy **https://anywhere.usc.edu.au/** into the text box and continue
 
 ![](https://i.imgur.com/qXynhew.png)
