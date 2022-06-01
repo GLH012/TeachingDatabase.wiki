@@ -30,3 +30,7 @@ Select your GitHub account if logged into multiple, decide on a repository name 
 ## Commits, Pulling, and Pushing
 
 Commits are essentially, save points. When you've completed a section of code it's a good recommendation to save the code and make a commit (title & Description), You can make as many commits as you want, and when you are done for the day, You can Push all your Commits to the main repository or your branch, and people can download it from their end.
+
+Making a commit is as simple as having files changed within the local repository folder, highlighting the files you wish to update on the repository and then adding a few comments on what has been changed for clarification before updating the official repository.
+
+![](https://i.imgur.com/oMGN0uS.png)
