@@ -5,10 +5,6 @@ This page is simply to help guide those who have little to no experience with Gi
 
 Github has a handy side application called **[GitHub Desktop](https://desktop.github.com)**. This is the main way to interact with the Repository directly. You can use an coding API's direct Git system, if you set it up correctly. In our project so far some users use PyCharm which has an inbuilt system to upload code to GitHub.
 
-## Creating a Repository 
-
-This step seems fairly simple, using the GitHub website you can create a git by (Will fix this later just temporary)
-
 ## Cloning repository
 
 To clone a repository start by opening up the GitHub desktop application and opening the drop-down menu for **File** and click **Clone Repository**, alternatively press **Ctrl + Shift + O**
