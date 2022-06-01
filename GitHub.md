@@ -17,7 +17,7 @@ With the window that pops up select the **URL** tab and insert the GitHub reposi
 
 ## Fork an existing repository
 
-Creating a fork of an existing repository allows you to create a clone of the current version of the repository that you have full access to edit, delete and add files to.
+Creating a fork of an existing repository allows you to create a clone of the current version of the repository selected. The fork that you create will have full access to edit, delete and add files to and can be used to experiment on things that may delete/replace code which are too bothersome to fix if an error occurs.
 
 On the [GitHub repository](https://github.com/GLH012) page you will be able to create a fork repository by clicking on ![](https://i.imgur.com/6CV0EqG.png) on the top right of the screen to open up the fork creation screen if you are logged into your GitHub account
 
