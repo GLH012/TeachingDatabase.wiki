@@ -21,15 +21,15 @@ After creating the schema, double click on the schema in the navigation tab to s
 
 ![](https://i.imgur.com/U4CZino.png)
 
-Now, look for the folder TeachingDatabase/API/teachingDB_API located in the GitHub folder and copy it to elsewhere on your computer as a local clone of the database.
+Now, copy the **TeachingDatabase** folder located in GitHub folder and copy it to elsewhere on your computer as a local clone of the database.
 
 ![](https://i.imgur.com/HIp93wY.png)
 
-With the copied folder of ‘teachingDB_API’ in a new location on your PC, right click on the folder and select ‘Open with Visual Studio’
+With the copied folder of **TeachingDatabase** in a new location on your PC, right click on the folder and select ‘Open with Visual Studio’
 
 ![](https://i.imgur.com/nKTHbCW.png)
 
-Once Visual Studio opens, a list of the files inside teachingDB_API should show up, open up classDb.py and set the ‘user’ to match the username used for the MySQL connection and password to match the MySQL connection password like so.
+Once Visual Studio opens, a list of the files inside **TeachingDatabase** should show up, open up classDb.py and set the ‘user’ to match the username used for the MySQL connection and password to match the MySQL connection password like so.
 
 ![](https://i.imgur.com/Ez6Mrtg.png)
 ![](https://i.imgur.com/RVG3w8U.png)
